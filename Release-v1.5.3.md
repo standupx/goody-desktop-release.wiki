@@ -1,5 +1,6 @@
 # Release v1.5.3
 
+## Novità
 - Aggiunta stampa di bilancio di magazzino
 - Migliorati riferimenti sui documenti
 
