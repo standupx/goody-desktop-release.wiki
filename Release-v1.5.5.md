@@ -2,4 +2,4 @@
 
 ## BugFix
 
-* Bug in inserimento note da POS che in alcuni cancellava gli sconti sulle righe.
+* In inserimento note da POS, in alcuni casi cancellava gli sconti sulle righe.
